@@ -1,4 +1,4 @@
-# Dollhouse
+# Dollhouse: a 3D storage unit inventory map
 
 A clickable 3D map of a storage unit, closet, garage or basement, showing what's on every shelf. It's for the things that matter but you don't need every day: the emergency kit, the baby gear you promised the neighbors, the folding chairs that come out once a year, the tax records. You build it by talking through the space with an AI. No tape measure, no floor-plan app.
 
@@ -12,6 +12,12 @@ A clickable 3D map of a storage unit, closet, garage or basement, showing what's
 - **Where does it go?** House rules map each kind of thing to one spot, so putting things away is a lookup instead of a decision.
 - **Now / Plan.** See what's in the way today (the exercise bike by the door, the moving boxes nobody opened), and the walkway once you've cleared it.
 - **Steps.** An optional checklist for a build or clear-out day, saved in your browser.
+
+## Use this when
+
+- You need to find which shelf or bin something is on in a storage unit, garage, closet or basement.
+- You want a home inventory you can look at as a 3D map.
+- You want an AI assistant to build the map from your description or a walk-through video. Give it [intake/SKILL.md](intake/SKILL.md).
 
 It's a single page that opens with a double-click and works offline. Your data stays in two plain files in your own folder.
 
